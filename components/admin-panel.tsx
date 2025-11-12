@@ -1,6 +1,7 @@
 "use client"
 
 import { useState } from "react"
+import Link from "next/link"
 import QuestionForm from "./question-form"
 import QuestionList from "./question-list"
 import type { Quiz } from "@/types/quiz"
@@ -38,13 +39,20 @@ export default function AdminPanel({ quizzes, setQuizzes }: AdminPanelProps) {
 
   return (
     <div className="space-y-6">
+      <Link
+        href="/quiz"
+        className="inline-flex items-center gap-2 text-primary font-bold hover:gap-3 transition-all mb-4"
+      >
+        <span>←</span> Kembali ke Mode Kuis
+      </Link>
+
       {/* Add New Button */}
       {!showForm && (
         <button
           onClick={() => setShowForm(true)}
-          className="w-full bg-gradient-to-r from-green-600 to-green-700 hover:from-green-700 hover:to-green-800 text-white font-bold py-3 px-4 rounded-lg transition-all duration-200"
+          className="w-full bg-gradient-to-r from-accent to-primary hover:shadow-2xl hover:shadow-accent/30 text-white font-bold py-3 px-4 rounded-xl transition-all duration-300 transform hover:scale-105"
         >
-          ➕ Tambah Pertanyaan Baru
+          ➕ Tambah Pertanyaan
         </button>
       )}
 

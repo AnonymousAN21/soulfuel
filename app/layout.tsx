@@ -9,8 +9,27 @@ const _geistMono = Geist_Mono({ subsets: ["latin"] })
 const _sora = Sora({ subsets: ["latin"] })
 
 export const metadata: Metadata = {
-  title: "Tugas Agama",
-  description: "Agama Tugas",
+  title: "Kuis Alkitab - Uji Pengetahuan Anda",
+  description:
+    "Aplikasi kuis Alkitab interaktif dengan pertanyaan menarik. Uji pengetahuan Anda tentang Alkitab dengan cara yang menyenangkan.",
+  generator: "v0.app",
+  icons: {
+    icon: [
+      {
+        url: "/icon-light-32x32.png",
+        media: "(prefers-color-scheme: light)",
+      },
+      {
+        url: "/icon-dark-32x32.png",
+        media: "(prefers-color-scheme: dark)",
+      },
+      {
+        url: "/icon.svg",
+        type: "image/svg+xml",
+      },
+    ],
+    apple: "/apple-icon.png",
+  },
 }
 
 export default function RootLayout({

@@ -1,6 +1,7 @@
 "use client"
 
 import { useState } from "react"
+import Link from "next/link"
 import QuizCard from "./quiz-card"
 import ResultsScreen from "./results-screen"
 import type { Quiz } from "@/types/quiz"
@@ -18,8 +19,11 @@ export default function QuizContainer({ quizzes }: QuizContainerProps) {
 
   if (quizzes.length === 0) {
     return (
-      <div className="text-center py-12">
-        <p className="text-gray-600 dark:text-gray-300 text-lg">Tidak ada pertanyaan kuis yang tersedia</p>
+      <div className="text-center py-12 space-y-4">
+        <p className="text-foreground/60 text-lg font-medium">Tidak ada pertanyaan kuis</p>
+        <Link href="/" className="inline-block text-primary font-bold hover:underline">
+          ← Kembali ke Menu
+        </Link>
       </div>
     )
   }

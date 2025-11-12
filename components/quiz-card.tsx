@@ -25,69 +25,80 @@ export default function QuizCard({
 }: QuizCardProps) {
   const progressPercentage = (questionNumber / totalQuestions) * 100
 
+  const answers = "pilihan" in quiz ? quiz.pilihan : quiz.jawaban || []
+  const correctAnswer = "jawabanBenar" in quiz ? quiz.jawabanBenar : undefined
+
   return (
-    <div className="space-y-6">
-      {/* Progress Bar */}
-      <div className="bg-white dark:bg-slate-800 rounded-xl p-6 shadow-lg">
-        <div className="flex justify-between items-center mb-2">
-          <span className="text-sm font-semibold text-gray-600 dark:text-gray-300">
-            Pertanyaan {questionNumber} dari {totalQuestions}
+    <div className="w-full max-w-2xl mx-auto space-y-6">
+      <div className="bg-white dark:bg-foreground/5 rounded-2xl p-6 shadow-lg border border-border">
+        <div className="flex justify-between items-center mb-3">
+          <span className="text-sm font-bold text-primary dark:text-accent">
+            Soal {questionNumber}/{totalQuestions}
           </span>
-          <span className="text-sm font-semibold text-blue-600 dark:text-blue-400">Skor: {score}</span>
+          <span className="text-sm font-bold text-accent dark:text-orange-400">Skor: {score}</span>
         </div>
-        <div className="w-full bg-gray-200 dark:bg-slate-700 rounded-full h-2">
+        <div className="w-full bg-gray-200 dark:bg-foreground/10 rounded-full h-3">
           <div
-            className="bg-gradient-to-r from-blue-600 to-blue-400 h-2 rounded-full transition-all duration-300"
+            className="bg-gradient-to-r from-primary via-secondary to-accent h-3 rounded-full transition-all duration-300"
             style={{ width: `${progressPercentage}%` }}
           ></div>
         </div>
       </div>
 
-      {/* Question Card */}
-      <div className="bg-white dark:bg-slate-800 rounded-xl p-8 shadow-lg">
-        <h2 className="text-2xl md:text-3xl font-bold text-blue-900 dark:text-white mb-8">{quiz.pertanyaan}</h2>
+      <div className="bg-white dark:bg-foreground/5 rounded-2xl p-8 shadow-lg border border-border">
+        <h2 className="text-2xl md:text-3xl font-black text-foreground mb-8 leading-tight">{quiz.pertanyaan}</h2>
 
-        {/* Answer Options */}
         <div className="space-y-3 mb-8">
-          {quiz.jawaban.map((jawaban, index) => (
-            <button
-              key={index}
-              onClick={() => onAnswer(index)}
-              disabled={answered}
-              className={`w-full p-4 rounded-lg text-left font-semibold transition-all duration-200 ${
-                selectedAnswer === index
-                  ? index === quiz.jawabanBenar
-                    ? "bg-green-500 text-white shadow-lg scale-105"
-                    : "bg-red-500 text-white shadow-lg scale-105"
-                  : "bg-gray-100 dark:bg-slate-700 text-gray-800 dark:text-white hover:bg-blue-100 dark:hover:bg-slate-600"
-              } ${answered ? "cursor-not-allowed" : "cursor-pointer"}`}
-            >
-              <span className="flex items-center">
-                <span className="inline-flex items-center justify-center w-6 h-6 rounded-full bg-white/20 mr-3">
-                  {String.fromCharCode(65 + index)}
+          {answers.map((jawaban, index) => {
+            const isCorrect = index === correctAnswer
+            const isSelected = selectedAnswer === index
+
+            return (
+              <button
+                key={index}
+                onClick={() => !answered && onAnswer(index)}
+                disabled={answered}
+                className={`w-full p-4 rounded-xl text-left font-semibold transition-all duration-200 border-2 transform ${
+                  isSelected
+                    ? isCorrect
+                      ? "bg-green-100 dark:bg-green-950 border-green-500 text-green-900 dark:text-green-100 scale-105"
+                      : "bg-red-100 dark:bg-red-950 border-red-500 text-red-900 dark:text-red-100 scale-105"
+                    : answered && !isCorrect
+                      ? "bg-gray-50 dark:bg-foreground/5 border-border text-foreground/50 opacity-50"
+                      : "bg-white dark:bg-foreground/5 border-border hover:border-primary/50 hover:bg-primary/5 cursor-pointer hover:shadow-md"
+                } ${answered ? "cursor-not-allowed" : ""}`}
+              >
+                <span className="flex items-center gap-3">
+                  <span className="inline-flex items-center justify-center w-8 h-8 rounded-lg bg-gradient-to-br from-primary to-accent text-white font-bold text-sm flex-shrink-0">
+                    {String.fromCharCode(65 + index)}
+                  </span>
+                  <span className="flex-1">{jawaban}</span>
                 </span>
-                {jawaban}
-              </span>
-            </button>
-          ))}
+              </button>
+            )
+          })}
         </div>
 
-        {/* Explanation */}
         {answered && (
-          <div className="bg-blue-50 dark:bg-slate-700 border-l-4 border-blue-600 p-4 mb-6 rounded">
-            <p className="text-gray-700 dark:text-gray-200">
-              <strong className="text-blue-600 dark:text-blue-400">Penjelasan:</strong> {quiz.penjelasan}
+          <div className="p-4 bg-primary/10 dark:bg-primary/20 border-l-4 border-primary rounded-lg mb-6 animate-slide-up">
+            <p className="font-semibold text-foreground mb-2">
+              {selectedAnswer === correctAnswer ? "✅ Benar!" : "❌ Salah"}
             </p>
+            {quiz.penjelasan && (
+              <>
+                <p className="text-sm text-foreground/80 mb-2">{quiz.penjelasan}</p>
+                {quiz.referensi && <p className="text-xs text-primary dark:text-accent font-mono">{quiz.referensi}</p>}
+              </>
+            )}
           </div>
         )}
 
-        {/* Next Button */}
         {answered && (
           <button
             onClick={onNext}
-            className="w-full bg-gradient-to-r from-blue-600 to-blue-700 hover:from-blue-700 hover:to-blue-800 text-white font-bold py-3 px-4 rounded-lg transition-all duration-200"
+            className="w-full bg-gradient-to-r from-primary to-secondary hover:shadow-lg hover:shadow-primary/50 text-white font-bold py-3 px-4 rounded-xl transition-all duration-300 transform hover:scale-105 animate-slide-up"
           >
-            Lanjutkan →
+            {questionNumber === totalQuestions ? "✓ Selesai" : "Lanjut →"}
           </button>
         )}
       </div>

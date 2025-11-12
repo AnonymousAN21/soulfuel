@@ -2,45 +2,108 @@
   "quizzes": [
     {
       "id": 1,
-      "pertanyaan": "Siapakah nabi pertama dalam Alkitab?",
-      "jawaban": ["Adam", "Nuh", "Abraham", "Musa"],
+      "pertanyaan": "Kapan peristiwa Pentakosta yang menandai lahirnya gereja terjadi?",
+      "jawaban": ["Setelah kebangkitan Yesus", "Sebelum penyaliban Yesus", "Saat Yesus lahir", "Pada masa Abraham"],
       "jawabanBenar": 0,
-      "penjelasan": "Adam adalah nabi pertama yang diciptakan oleh Allah dan menerima wahyu langsung."
+      "penjelasan": "Peristiwa Pentakosta terjadi setelah kebangkitan dan kenaikan Yesus, ketika Roh Kudus dicurahkan kepada para murid dan gereja mula-mula lahir."
     },
     {
       "id": 2,
-      "pertanyaan": "Berapa banyak kitab yang ada dalam Perjanjian Baru?",
-      "jawaban": ["27 kitab", "30 kitab", "39 kitab", "66 kitab"],
+      "pertanyaan": "Siapakah rasul yang dikenal sebagai pemimpin gereja mula-mula di Yerusalem?",
+      "jawaban": ["Petrus", "Paulus", "Yohanes", "Stefanus"],
       "jawabanBenar": 0,
-      "penjelasan": "Perjanjian Baru terdiri dari 27 kitab yang mencakup Injil, Kisah Para Rasul, surat-surat, dan Wahyu."
+      "penjelasan": "Petrus dikenal sebagai pemimpin utama gereja mula-mula di Yerusalem dan sering berbicara di hadapan banyak orang setelah Pentakosta."
     },
     {
       "id": 3,
-      "pertanyaan": "Siapakah yang menulis sebagian besar surat dalam Perjanjian Baru?",
-      "jawaban": ["Petrus", "Paulus", "Yohanes", "Yakobus"],
+      "pertanyaan": "Di kota manakah pengikut Yesus pertama kali disebut 'orang Kristen'?",
+      "jawaban": ["Yerusalem", "Antiochia", "Korintus", "Efesus"],
       "jawabanBenar": 1,
-      "penjelasan": "Paulus menulis 13 kitab surat yang ada dalam Perjanjian Baru, menjadikannya penulis paling produktif."
+      "penjelasan": "Dalam Kisah Para Rasul 11:26 disebutkan bahwa di kota Antiokhia murid-murid Yesus pertama kali disebut 'orang Kristen'."
     },
     {
       "id": 4,
-      "pertanyaan": "Di mana Yesus dilahirkan menurut Alkitab?",
-      "jawaban": ["Yerusalem", "Nazaret", "Betlehem", "Kapernaum"],
-      "jawabanBenar": 2,
-      "penjelasan": "Yesus dilahirkan di Betlehem, kota Daud, sesuai dengan ramalan nabi."
+      "pertanyaan": "Siapakah kaisar Romawi yang melegalkan agama Kristen melalui Edik Milano?",
+      "jawaban": ["Konstantinus Agung", "Nero", "Kaisar Augustus", "Tiberius"],
+      "jawabanBenar": 0,
+      "penjelasan": "Kaisar Konstantinus Agung mengeluarkan Edik Milano pada tahun 313 M yang memberikan kebebasan beragama kepada umat Kristen."
     },
     {
       "id": 5,
-      "pertanyaan": "Siapakah pendiri gereja Kristen pertama?",
-      "jawaban": ["Yohanes Pembaptis", "Petrus", "Yesus Kristus", "Paulus"],
-      "jawabanBenar": 2,
-      "penjelasan": "Yesus Kristus adalah pendiri gereja Kristen, yang dimulai dengan para muridnya yang dipilih."
+      "pertanyaan": "Kapan Konsili Nicea pertama kali diadakan?",
+      "jawaban": ["313 M", "325 M", "400 M", "451 M"],
+      "jawabanBenar": 1,
+      "penjelasan": "Konsili Nicea pertama diadakan pada tahun 325 M untuk menentang ajaran Arianisme dan menetapkan dasar iman Kristen."
     },
     {
       "id": 6,
-      "pertanyaan": "Berapa lama Nuh membangun bahtera?",
-      "jawaban": ["5 tahun", "10 tahun", "50 tahun", "120 tahun"],
-      "jawabanBenar": 3,
-      "penjelasan": "Menurut Alkitab, Allah memberi Nuh 120 tahun untuk membangun bahtera sebelum air bah."
+      "pertanyaan": "Siapakah tokoh utama yang memimpin Reformasi Gereja di Jerman?",
+      "jawaban": ["John Calvin", "Martin Luther", "Ulrich Zwingli", "Ignatius Loyola"],
+      "jawabanBenar": 1,
+      "penjelasan": "Martin Luther memulai Reformasi Gereja di Jerman pada tahun 1517 dengan menempelkan 95 dalil di pintu gereja Wittenberg."
+    },
+    {
+      "id": 7,
+      "pertanyaan": "Siapakah tokoh utama Reformasi Gereja di Swiss?",
+      "jawaban": ["Ulrich Zwingli", "John Calvin", "Martin Luther", "Thomas More"],
+      "jawabanBenar": 0,
+      "penjelasan": "Ulrich Zwingli adalah tokoh utama Reformasi Gereja di Swiss yang memperjuangkan pembaruan sejajar dengan Martin Luther."
+    },
+    {
+      "id": 8,
+      "pertanyaan": "Konsili Trente (1545–1563) diadakan oleh Gereja Katolik untuk tujuan apa?",
+      "jawaban": ["Mendukung Reformasi", "Menanggapi Reformasi", "Menghapuskan sakramen", "Membentuk gereja baru"],
+      "jawabanBenar": 1,
+      "penjelasan": "Konsili Trente diadakan untuk menanggapi Reformasi Protestan dan menetapkan kembali ajaran serta praktik Gereja Katolik."
+    },
+    {
+      "id": 9,
+      "pertanyaan": "Siapakah pendiri ordo Jesuit yang berperan dalam pemulihan Gereja Katolik?",
+      "jawaban": ["Ignatius Loyola", "Francis Xavier", "Thomas Aquinas", "John Knox"],
+      "jawabanBenar": 0,
+      "penjelasan": "Ignatius Loyola mendirikan Serikat Yesus (Jesuit) pada abad ke-16 yang berperan besar dalam pendidikan dan misi Katolik."
+    },
+    {
+      "id": 10,
+      "pertanyaan": "Apa nama perpecahan besar antara Gereja Barat dan Gereja Timur pada tahun 1054?",
+      "jawaban": ["Reformasi", "Skisma Besar", "Konsili Efesus", "Perang Salib"],
+      "jawabanBenar": 1,
+      "penjelasan": "Perpecahan pada tahun 1054 dikenal sebagai Skisma Besar yang memisahkan Gereja Barat (Katolik Roma) dan Gereja Timur (Ortodoks)."
+    },
+    {
+      "id": 11,
+      "pertanyaan": "Siapakah tokoh Reformasi yang berpengaruh di Jenewa, Swiss?",
+      "jawaban": ["John Calvin", "Martin Luther", "Ulrich Zwingli", "John Wesley"],
+      "jawabanBenar": 0,
+      "penjelasan": "John Calvin adalah pemimpin Reformasi di Jenewa yang mengembangkan teologi Reformed yang berpengaruh luas di Eropa."
+    },
+    {
+      "id": 12,
+      "pertanyaan": "Gerakan Metodis dimulai oleh tokoh bernama?",
+      "jawaban": ["John Wesley", "William Tyndale", "George Whitefield", "Charles Spurgeon"],
+      "jawabanBenar": 0,
+      "penjelasan": "John Wesley memulai gerakan Metodis pada abad ke-18 di Inggris, menekankan kehidupan suci dan pelayanan sosial."
+    },
+    {
+      "id": 13,
+      "pertanyaan": "Pada tahun berapakah Reformasi Protestan dimulai?",
+      "jawaban": ["1200", "1347", "1517", "1600"],
+      "jawabanBenar": 2,
+      "penjelasan": "Reformasi Protestan dimulai pada tahun 1517 ketika Martin Luther menempelkan 95 dalilnya di Wittenberg."
+    },
+    {
+      "id": 14,
+      "pertanyaan": "Gerakan Ekumene bertujuan untuk apa?",
+      "jawaban": ["Menyeragamkan doktrin", "Mempersatukan umat Kristen dari berbagai denominasi", "Mendirikan gereja baru", "Menolak ajaran Katolik"],
+      "jawabanBenar": 1,
+      "penjelasan": "Gerakan Ekumene bertujuan untuk mempersatukan gereja-gereja Kristen dari berbagai denominasi dalam semangat kesatuan iman."
+    },
+    {
+      "id": 15,
+      "pertanyaan": "Konsili Vatikan II (1962–1965) membawa perubahan besar dalam hal apa?",
+      "jawaban": ["Liturgi, hubungan antaragama, dan peran umat awam", "Penyusunan Alkitab baru", "Penghapusan sakramen", "Pemisahan gereja Katolik dan Protestan"],
+      "jawabanBenar": 0,
+      "penjelasan": "Konsili Vatikan II membawa pembaruan dalam liturgi, membuka dialog antaragama, dan menekankan peran aktif umat awam dalam gereja."
     }
   ]
 }
