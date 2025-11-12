@@ -1,0 +1,46 @@
+{
+  "quizzes": [
+    {
+      "id": 1,
+      "pertanyaan": "Siapakah nabi pertama dalam Alkitab?",
+      "jawaban": ["Adam", "Nuh", "Abraham", "Musa"],
+      "jawabanBenar": 0,
+      "penjelasan": "Adam adalah nabi pertama yang diciptakan oleh Allah dan menerima wahyu langsung."
+    },
+    {
+      "id": 2,
+      "pertanyaan": "Berapa banyak kitab yang ada dalam Perjanjian Baru?",
+      "jawaban": ["27 kitab", "30 kitab", "39 kitab", "66 kitab"],
+      "jawabanBenar": 0,
+      "penjelasan": "Perjanjian Baru terdiri dari 27 kitab yang mencakup Injil, Kisah Para Rasul, surat-surat, dan Wahyu."
+    },
+    {
+      "id": 3,
+      "pertanyaan": "Siapakah yang menulis sebagian besar surat dalam Perjanjian Baru?",
+      "jawaban": ["Petrus", "Paulus", "Yohanes", "Yakobus"],
+      "jawabanBenar": 1,
+      "penjelasan": "Paulus menulis 13 kitab surat yang ada dalam Perjanjian Baru, menjadikannya penulis paling produktif."
+    },
+    {
+      "id": 4,
+      "pertanyaan": "Di mana Yesus dilahirkan menurut Alkitab?",
+      "jawaban": ["Yerusalem", "Nazaret", "Betlehem", "Kapernaum"],
+      "jawabanBenar": 2,
+      "penjelasan": "Yesus dilahirkan di Betlehem, kota Daud, sesuai dengan ramalan nabi."
+    },
+    {
+      "id": 5,
+      "pertanyaan": "Siapakah pendiri gereja Kristen pertama?",
+      "jawaban": ["Yohanes Pembaptis", "Petrus", "Yesus Kristus", "Paulus"],
+      "jawabanBenar": 2,
+      "penjelasan": "Yesus Kristus adalah pendiri gereja Kristen, yang dimulai dengan para muridnya yang dipilih."
+    },
+    {
+      "id": 6,
+      "pertanyaan": "Berapa lama Nuh membangun bahtera?",
+      "jawaban": ["5 tahun", "10 tahun", "50 tahun", "120 tahun"],
+      "jawabanBenar": 3,
+      "penjelasan": "Menurut Alkitab, Allah memberi Nuh 120 tahun untuk membangun bahtera sebelum air bah."
+    }
+  ]
+}
